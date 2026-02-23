@@ -1,0 +1,5 @@
+spring:
+  application:
+    name: 0001_Sprig_Rest
+server:
+  port: 9095
